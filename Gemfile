@@ -23,7 +23,7 @@ end
 
 group :development, :lint do
   gem 'overcommit', '>= 0.64'
-  gem 'rubocop', '~> 1.92.0'
+  gem 'rubocop', '~> 1.93.0'
   gem 'rubocop-minitest', '~> 0.41.0'
   gem 'rubocop-packaging', '~> 0.6.0'
   gem 'rubocop-performance', '~> 1.27.0'
